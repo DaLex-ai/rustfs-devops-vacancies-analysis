@@ -1,5 +1,5 @@
-# Lab 6 - Batch processing with Apache Iceberg and PySpark
+# Lab 7 — Streaming processing with Kafka and Apache Iceberg
 
-[Lab 6 documentation](lab6/README.md)
+[Lab 7 documentation](lab7/README.md)
 
-The six CSV files in results/duckdb and results/salary are reference outputs from HW3, required for reconciliation.
+Uses the Silver table produced in [Lab 6](lab6/README.md). Lab 6 sources are retained as the upstream dependency.

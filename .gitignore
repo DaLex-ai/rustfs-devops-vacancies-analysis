@@ -37,3 +37,7 @@ Thumbs.db
 infra/disk*/
 infra/data/
 infra/logs/
+
+# Lab 7 evidence
+!lab7/results/lag.log
+lab7/results/batch.json
