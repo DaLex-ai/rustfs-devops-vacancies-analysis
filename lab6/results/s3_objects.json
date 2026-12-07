@@ -1,0 +1,534 @@
+[
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-06ffc439-27b2-4278-9ec9-cc0f9f8701e7.parquet",
+    "size": 7659934
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-0997f250-b38f-4191-9f51-ac3df5756bda.parquet",
+    "size": 7595754
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-12cc5fd8-51e1-42dd-a6de-3f5d01d458e1.parquet",
+    "size": 7274476
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-1751e7c8-aa64-43de-ae4b-12febef51790.parquet",
+    "size": 8312870
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-31c66a19-417b-4305-8a2a-a1633c8580f7.parquet",
+    "size": 7782939
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-34d23b1f-9f83-498f-966b-92529c7385b6.parquet",
+    "size": 7928020
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-41e09913-afb2-4eef-a414-2fe4b2dcee1d.parquet",
+    "size": 8092293
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-4832c2c2-f3e3-4653-a6d7-3f28ce1cf957.parquet",
+    "size": 7397544
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-4d26d265-c85a-4f7e-8780-f72b05991717.parquet",
+    "size": 7647964
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-4ed5423d-7f96-4e1a-bcfc-3b51c7ecfe89.parquet",
+    "size": 7442513
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-598039f1-0679-464e-8dc1-9d03bd8c9f02.parquet",
+    "size": 7240908
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-5b8ed7af-95eb-4d9d-b280-717d5d67f3cf.parquet",
+    "size": 7730242
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-602401fa-31e6-45f1-9746-91299d4e11a5.parquet",
+    "size": 8195745
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-6e2b0a62-0001-4182-bd43-3af1f55fbeea.parquet",
+    "size": 7843268
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-8339f3af-aa98-4643-ae1b-673689c4be6e.parquet",
+    "size": 7823467
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-9cbf0612-e3d6-4a43-acbb-028394f1af4d.parquet",
+    "size": 7771633
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-9f5b571d-58b6-4e6e-9158-03451b390dd9.parquet",
+    "size": 7789012
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-a172dcc4-171f-4408-9be9-782daa8e9e04.parquet",
+    "size": 2230830
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-a92d583b-bb76-4f02-8f73-89d206ef7ce9.parquet",
+    "size": 7640838
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-ad50c487-5302-4b2a-8018-64afd702a800.parquet",
+    "size": 7320066
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-ae6de772-dad3-4f66-af3c-a707f866c8c0.parquet",
+    "size": 7673477
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-d07421e2-a795-4155-9cdc-fde4fc36b266.parquet",
+    "size": 8096439
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-d284773a-a26d-4fcf-b5c7-8651db65cebd.parquet",
+    "size": 7985076
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-d803c2bd-ac78-4ace-bfe3-a1b277f7c9cc.parquet",
+    "size": 7748412
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-dd350c9f-679c-4889-9dba-9b5ffdc0a009.parquet",
+    "size": 8270338
+  },
+  {
+    "key": "warehouse/hw6/bronze/data/00000-0-fd7303cd-aefc-4bf1-a412-79bf0f062052.parquet",
+    "size": 8260573
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00000-7f88cf3c-e3ed-42ce-9eb1-90c177a1a0e1.metadata.json",
+    "size": 2027
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00000-956d11aa-43aa-48aa-9144-17a4a9042e70.metadata.json",
+    "size": 2027
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00000-cfec7eed-27d3-491a-86e8-2006eb051d1f.metadata.json",
+    "size": 2027
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00001-4f81dfb0-af9a-4746-b545-e3121579184f.metadata.json",
+    "size": 2835
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00002-115c0c72-6659-4b52-87b2-768523687227.metadata.json",
+    "size": 3584
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00003-ae192773-de20-4cc9-85b7-2284e90f3c05.metadata.json",
+    "size": 4339
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00004-de8390ce-0833-4c34-b7ae-a8738465a54c.metadata.json",
+    "size": 5093
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00005-07330689-ad01-492f-9bd1-20fde1dde2cd.metadata.json",
+    "size": 5847
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00006-12bc58c8-9c7e-48f3-9769-f9dd1f194566.metadata.json",
+    "size": 6596
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00007-1e128cdb-d56f-4e63-ae91-5095e3f3b019.metadata.json",
+    "size": 7351
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00008-5b27de26-8019-4dc8-94e6-5dbeeca143dc.metadata.json",
+    "size": 8105
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00009-a4b122d0-218d-46be-ba1c-baab2a37d2c6.metadata.json",
+    "size": 8859
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00010-e6797eb4-c4b4-40e4-939a-480790e5d35d.metadata.json",
+    "size": 9616
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00011-e977f748-92f4-4336-b70b-bb5ee0437f7c.metadata.json",
+    "size": 10373
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00012-f12393ad-2f6f-4f8a-b894-117eec055fe9.metadata.json",
+    "size": 11130
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00013-793808d0-0775-4e01-b633-f1e2c53c5f60.metadata.json",
+    "size": 11887
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00014-fd5f6219-e896-4056-b26b-881a4a094f0b.metadata.json",
+    "size": 12645
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00015-e917803f-ba29-4c80-b2c8-e2c3e4531671.metadata.json",
+    "size": 13403
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00016-33607393-832a-4104-a549-13682683b7f1.metadata.json",
+    "size": 14161
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00017-ac50d776-71a2-45a8-bce8-f17425c3897d.metadata.json",
+    "size": 14919
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00018-f7c00382-3300-409e-acc9-1039c7cb9565.metadata.json",
+    "size": 15677
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00019-ff6478c7-19a3-4297-b1a1-c3689e935280.metadata.json",
+    "size": 16435
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00020-37b8befb-4154-45d2-98ad-4c4405730678.metadata.json",
+    "size": 17193
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00021-e1fd70e0-20d0-4d29-8b3b-1afb8b7f8d1a.metadata.json",
+    "size": 17951
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00022-00aa491e-07aa-41fa-ac64-ac4a3ece4319.metadata.json",
+    "size": 18709
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00023-ae36cb31-541d-4b5e-930b-1802a71a89db.metadata.json",
+    "size": 19467
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00024-911fcffc-017a-4ed2-8996-8f5ca535d934.metadata.json",
+    "size": 20220
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00025-f8296867-aba4-49d2-a96d-0fce7563ce05.metadata.json",
+    "size": 20979
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/00026-eab27397-b019-489b-a177-a89f57f50e65.metadata.json",
+    "size": 21737
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/06ffc439-27b2-4278-9ec9-cc0f9f8701e7-m0.avro",
+    "size": 6101
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/0997f250-b38f-4191-9f51-ac3df5756bda-m0.avro",
+    "size": 6112
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/12cc5fd8-51e1-42dd-a6de-3f5d01d458e1-m0.avro",
+    "size": 6141
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/1751e7c8-aa64-43de-ae4b-12febef51790-m0.avro",
+    "size": 6153
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/31c66a19-417b-4305-8a2a-a1633c8580f7-m0.avro",
+    "size": 6158
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/34d23b1f-9f83-498f-966b-92529c7385b6-m0.avro",
+    "size": 6115
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/41e09913-afb2-4eef-a414-2fe4b2dcee1d-m0.avro",
+    "size": 6166
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/4832c2c2-f3e3-4653-a6d7-3f28ce1cf957-m0.avro",
+    "size": 6117
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/4d26d265-c85a-4f7e-8780-f72b05991717-m0.avro",
+    "size": 6113
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/4ed5423d-7f96-4e1a-bcfc-3b51c7ecfe89-m0.avro",
+    "size": 6149
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/598039f1-0679-464e-8dc1-9d03bd8c9f02-m0.avro",
+    "size": 6112
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/5b8ed7af-95eb-4d9d-b280-717d5d67f3cf-m0.avro",
+    "size": 6153
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/602401fa-31e6-45f1-9746-91299d4e11a5-m0.avro",
+    "size": 6163
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/6e2b0a62-0001-4182-bd43-3af1f55fbeea-m0.avro",
+    "size": 6166
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/8339f3af-aa98-4643-ae1b-673689c4be6e-m0.avro",
+    "size": 6154
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/9cbf0612-e3d6-4a43-acbb-028394f1af4d-m0.avro",
+    "size": 6144
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/9f5b571d-58b6-4e6e-9158-03451b390dd9-m0.avro",
+    "size": 6149
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/a172dcc4-171f-4408-9be9-782daa8e9e04-m0.avro",
+    "size": 6169
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/a92d583b-bb76-4f02-8f73-89d206ef7ce9-m0.avro",
+    "size": 6103
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/ad50c487-5302-4b2a-8018-64afd702a800-m0.avro",
+    "size": 6156
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/ae6de772-dad3-4f66-af3c-a707f866c8c0-m0.avro",
+    "size": 6157
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/d07421e2-a795-4155-9cdc-fde4fc36b266-m0.avro",
+    "size": 6106
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/d284773a-a26d-4fcf-b5c7-8651db65cebd-m0.avro",
+    "size": 6148
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/d803c2bd-ac78-4ace-bfe3-a1b277f7c9cc-m0.avro",
+    "size": 6154
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/dd350c9f-679c-4889-9dba-9b5ffdc0a009-m0.avro",
+    "size": 6162
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/fd7303cd-aefc-4bf1-a412-79bf0f062052-m0.avro",
+    "size": 6163
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-1116433494091873875-0-d803c2bd-ac78-4ace-bfe3-a1b277f7c9cc.avro",
+    "size": 2376
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-1163587934805694658-0-12cc5fd8-51e1-42dd-a6de-3f5d01d458e1.avro",
+    "size": 2238
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-1211213493149121262-0-1751e7c8-aa64-43de-ae4b-12febef51790.avro",
+    "size": 2909
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-1313927425720258088-0-d07421e2-a795-4155-9cdc-fde4fc36b266.avro",
+    "size": 2606
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-1882188211008407748-0-9f5b571d-58b6-4e6e-9158-03451b390dd9.avro",
+    "size": 2560
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-2422877914103538087-0-06ffc439-27b2-4278-9ec9-cc0f9f8701e7.avro",
+    "size": 2150
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-3817074574065365374-0-4ed5423d-7f96-4e1a-bcfc-3b51c7ecfe89.avro",
+    "size": 2693
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-4516705831553119761-0-9cbf0612-e3d6-4a43-acbb-028394f1af4d.avro",
+    "size": 2510
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-469284166966307732-0-dd350c9f-679c-4889-9dba-9b5ffdc0a009.avro",
+    "size": 2870
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-4935620273479751851-0-d284773a-a26d-4fcf-b5c7-8651db65cebd.avro",
+    "size": 1913
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-5321988609096485209-0-0997f250-b38f-4191-9f51-ac3df5756bda.avro",
+    "size": 2196
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-5767909793502761952-0-fd7303cd-aefc-4bf1-a412-79bf0f062052.avro",
+    "size": 2784
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-6143995985760315118-0-598039f1-0679-464e-8dc1-9d03bd8c9f02.avro",
+    "size": 2285
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-6232756161527803664-0-602401fa-31e6-45f1-9746-91299d4e11a5.avro",
+    "size": 2826
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-6702515796244708470-0-4832c2c2-f3e3-4653-a6d7-3f28ce1cf957.avro",
+    "size": 2008
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-7348999521806311726-0-5b8ed7af-95eb-4d9d-b280-717d5d67f3cf.avro",
+    "size": 2330
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-7766742478284771152-0-4d26d265-c85a-4f7e-8780-f72b05991717.avro",
+    "size": 2648
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-7873835065021800852-0-a92d583b-bb76-4f02-8f73-89d206ef7ce9.avro",
+    "size": 2102
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-8069292835003493738-0-8339f3af-aa98-4643-ae1b-673689c4be6e.avro",
+    "size": 2462
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-8112262699387987834-0-31c66a19-417b-4305-8a2a-a1633c8580f7.avro",
+    "size": 1961
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-8212476008996884634-0-41e09913-afb2-4eef-a414-2fe4b2dcee1d.avro",
+    "size": 2737
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-8744751372796636708-0-a172dcc4-171f-4408-9be9-782daa8e9e04.avro",
+    "size": 2955
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-8950745494774441079-0-6e2b0a62-0001-4182-bd43-3af1f55fbeea.avro",
+    "size": 2421
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-9002755295201869232-0-ae6de772-dad3-4f66-af3c-a707f866c8c0.avro",
+    "size": 1780
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-908792477744245359-0-ad50c487-5302-4b2a-8018-64afd702a800.avro",
+    "size": 2058
+  },
+  {
+    "key": "warehouse/hw6/bronze/metadata/snap-976598210072769191-0-34d23b1f-9f83-498f-966b-92529c7385b6.avro",
+    "size": 1855
+  },
+  {
+    "key": "warehouse/hw6/gold/data/00000-0-8e02da31-1c2b-4bb6-b858-cff6323a8b48.parquet",
+    "size": 827866
+  },
+  {
+    "key": "warehouse/hw6/gold/data/00000-0-eac31595-c5d5-471e-8cec-d11394dcd270.parquet",
+    "size": 832752
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/00000-772e6e83-512a-47d9-af60-545861543138.metadata.json",
+    "size": 997
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/00001-15c10503-cee2-45fb-b2f3-58b44985935f.metadata.json",
+    "size": 1803
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/00002-3edacfea-3b2f-48ef-890a-dd9ce466cbaf.metadata.json",
+    "size": 2006
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/00003-47f5df74-82d1-486d-afcf-a16fe4a763e7.metadata.json",
+    "size": 3354
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/8e02da31-1c2b-4bb6-b858-cff6323a8b48-m0.avro",
+    "size": 4660
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/96dc22a9-94b0-42d7-8704-070df765bdbf-m0.avro",
+    "size": 4661
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/eac31595-c5d5-471e-8cec-d11394dcd270-m0.avro",
+    "size": 4659
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/snap-2416239278975975909-0-96dc22a9-94b0-42d7-8704-070df765bdbf.avro",
+    "size": 1791
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/snap-8378316189130257435-0-eac31595-c5d5-471e-8cec-d11394dcd270.avro",
+    "size": 1793
+  },
+  {
+    "key": "warehouse/hw6/gold/metadata/snap-9187415625206596268-0-8e02da31-1c2b-4bb6-b858-cff6323a8b48.avro",
+    "size": 1778
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2023-12/00000-2-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 262853
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-01/00000-9-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 219292
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-02/00000-1-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 507291
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-03/00000-3-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 764086
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-04/00000-8-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 258959
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-05/00000-6-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 336387
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-06/00000-7-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 224079
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-07/00000-5-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 537785
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-08/00000-4-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 1105888
+  },
+  {
+    "key": "warehouse/hw6/silver/data/publication_month=2024-09/00000-0-97ae49be-005f-4375-b204-615ac0573af5.parquet",
+    "size": 860013
+  },
+  {
+    "key": "warehouse/hw6/silver/metadata/00000-303cce69-2302-4146-8e28-abdb6eab785b.metadata.json",
+    "size": 2753
+  },
+  {
+    "key": "warehouse/hw6/silver/metadata/00001-e0ac49bb-7034-482c-9370-0117d9539b3f.metadata.json",
+    "size": 3594
+  },
+  {
+    "key": "warehouse/hw6/silver/metadata/97ae49be-005f-4375-b204-615ac0573af5-m0.avro",
+    "size": 15431
+  },
+  {
+    "key": "warehouse/hw6/silver/metadata/snap-7111906574929467672-0-97ae49be-005f-4375-b204-615ac0573af5.avro",
+    "size": 1791
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "stack_size": 1,
+    "stack": [
+      "Linux"
+    ],
+    "vacancy_count": 2190,
+    "salary_count": 478,
+    "median_rub": 200000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "Kubernetes"
+    ],
+    "vacancy_count": 1831,
+    "salary_count": 389,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "Docker"
+    ],
+    "vacancy_count": 1812,
+    "salary_count": 457,
+    "median_rub": 217500.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "DevOps"
+    ],
+    "vacancy_count": 1288,
+    "salary_count": 343,
+    "median_rub": 215000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "Ansible"
+    ],
+    "vacancy_count": 1232,
+    "salary_count": 266,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "Python"
+    ],
+    "vacancy_count": 1058,
+    "salary_count": 213,
+    "median_rub": 200000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "CI/CD"
+    ],
+    "vacancy_count": 1020,
+    "salary_count": 222,
+    "median_rub": 225000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "Bash"
+    ],
+    "vacancy_count": 925,
+    "salary_count": 219,
+    "median_rub": 215000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "PostgreSQL"
+    ],
+    "vacancy_count": 892,
+    "salary_count": 245,
+    "median_rub": 239250.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "Grafana"
+    ],
+    "vacancy_count": 823,
+    "salary_count": 220,
+    "median_rub": 232450.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "Docker",
+      "Kubernetes"
+    ],
+    "vacancy_count": 1221,
+    "salary_count": 290,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "Docker",
+      "Linux"
+    ],
+    "vacancy_count": 1190,
+    "salary_count": 314,
+    "median_rub": 209400.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "Kubernetes",
+      "Linux"
+    ],
+    "vacancy_count": 1143,
+    "salary_count": 258,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "Ansible",
+      "Linux"
+    ],
+    "vacancy_count": 863,
+    "salary_count": 190,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "DevOps",
+      "Linux"
+    ],
+    "vacancy_count": 825,
+    "salary_count": 232,
+    "median_rub": 200000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "DevOps",
+      "Kubernetes"
+    ],
+    "vacancy_count": 800,
+    "salary_count": 199,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "DevOps",
+      "Docker"
+    ],
+    "vacancy_count": 798,
+    "salary_count": 243,
+    "median_rub": 210000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "Ansible",
+      "Docker"
+    ],
+    "vacancy_count": 774,
+    "salary_count": 183,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "Ansible",
+      "Kubernetes"
+    ],
+    "vacancy_count": 756,
+    "salary_count": 161,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 2,
+    "stack": [
+      "Linux",
+      "Python"
+    ],
+    "vacancy_count": 738,
+    "salary_count": 151,
+    "median_rub": 208800.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "vacancy_count": 792,
+    "salary_count": 199,
+    "median_rub": 239250.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "DevOps",
+      "Docker",
+      "Kubernetes"
+    ],
+    "vacancy_count": 573,
+    "salary_count": 161,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "Ansible",
+      "Docker",
+      "Kubernetes"
+    ],
+    "vacancy_count": 541,
+    "salary_count": 119,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "Ansible",
+      "Docker",
+      "Linux"
+    ],
+    "vacancy_count": 540,
+    "salary_count": 130,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "DevOps",
+      "Docker",
+      "Linux"
+    ],
+    "vacancy_count": 538,
+    "salary_count": 172,
+    "median_rub": 200000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "Ansible",
+      "Kubernetes",
+      "Linux"
+    ],
+    "vacancy_count": 520,
+    "salary_count": 114,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "DevOps",
+      "Kubernetes",
+      "Linux"
+    ],
+    "vacancy_count": 517,
+    "salary_count": 136,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes"
+    ],
+    "vacancy_count": 423,
+    "salary_count": 107,
+    "median_rub": 250000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "Bash",
+      "Linux",
+      "Python"
+    ],
+    "vacancy_count": 414,
+    "salary_count": 85,
+    "median_rub": 220000.0,
+    "threshold": 10
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      "Docker",
+      "Linux",
+      "Python"
+    ],
+    "vacancy_count": 405,
+    "salary_count": 100,
+    "median_rub": 214400.0,
+    "threshold": 10
+  }
+]
