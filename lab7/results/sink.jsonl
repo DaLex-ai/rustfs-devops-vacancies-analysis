@@ -1,0 +1,5 @@
+%3|1796648226.204|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/1]: localhost:19092/1: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2029ms in state CONNECT)
+{"time": "2026-12-07T12:57:21.904224+00:00", "offset": 0, "vacancy_id": 107278184, "total": 1}
+{"time": "2026-12-07T12:57:31.843034+00:00", "offset": 1, "vacancy_id": 107147513, "total": 2}
+{"time": "2026-12-07T12:57:41.386532+00:00", "offset": 2, "vacancy_id": 107147322, "total": 3}
+{"time": "2026-12-07T12:57:50.830973+00:00", "offset": 3, "vacancy_id": 107142253, "total": 4}

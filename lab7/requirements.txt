@@ -1,0 +1,2 @@
+confluent-kafka==2.13.2
+-r ../lab6/requirements.txt

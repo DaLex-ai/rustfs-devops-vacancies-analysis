@@ -1,0 +1,20 @@
+{
+  "1": {
+    "groups": 1560,
+    "old_groups": 1560,
+    "frequency_mismatches": 0,
+    "old_salary_mismatches": 0
+  },
+  "2": {
+    "groups": 22311,
+    "old_groups": 22311,
+    "frequency_mismatches": 0,
+    "old_salary_mismatches": 0
+  },
+  "3": {
+    "groups": 152803,
+    "old_groups": 152803,
+    "frequency_mismatches": 0,
+    "old_salary_mismatches": 0
+  }
+}

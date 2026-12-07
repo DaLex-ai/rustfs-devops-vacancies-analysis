@@ -1,0 +1,25 @@
+%3|1796648305.864|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/bootstrap]: localhost:19092/bootstrap: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2032ms in state CONNECT)
+%3|1796648308.025|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/1]: localhost:19092/1: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2038ms in state CONNECT)
+%3|1796648310.122|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/bootstrap]: localhost:19092/bootstrap: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2035ms in state CONNECT)
+%3|1796648310.183|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/1]: localhost:19092/1: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2036ms in state CONNECT, 1 identical error(s) suppressed)
+%3|1796648314.371|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/bootstrap]: localhost:19092/bootstrap: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2028ms in state CONNECT)
+%3|1796648316.463|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/bootstrap]: localhost:19092/bootstrap: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2032ms in state CONNECT, 1 identical error(s) suppressed)
+%3|1796648322.863|FAIL|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator: localhost:19092: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2045ms in state CONNECT)
+%3|1796648324.996|FAIL|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator: localhost:19092: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2041ms in state CONNECT, 1 identical error(s) suppressed)
+{"time": "2026-12-07T12:59:02.357505+00:00", "offset": 28, "total": 29, "batch": 25}
+{"time": "2026-12-07T12:59:11.005238+00:00", "offset": 53, "total": 54, "batch": 25}
+{"time": "2026-12-07T12:59:20.232429+00:00", "offset": 75, "total": 76, "batch": 22}
+{"time": "2026-12-07T13:01:27.097143+00:00", "offset": 76, "total": 77, "batch": 1}
+{"time": "2026-12-07T13:01:35.159899+00:00", "offset": 81, "total": 82, "batch": 5}
+{"time": "2026-12-07T13:01:43.818514+00:00", "offset": 86, "total": 87, "batch": 5}
+{"time": "2026-12-07T13:01:52.054400+00:00", "offset": 92, "total": 93, "batch": 6}
+{"time": "2026-12-07T13:02:00.510267+00:00", "offset": 98, "total": 99, "batch": 6}
+{"time": "2026-12-07T13:02:08.532538+00:00", "offset": 103, "total": 104, "batch": 5}
+{"time": "2026-12-07T13:02:16.509068+00:00", "offset": 108, "total": 109, "batch": 5}
+{"time": "2026-12-07T13:02:26.337370+00:00", "offset": 114, "total": 115, "batch": 6}
+{"time": "2026-12-07T13:02:34.572775+00:00", "offset": 120, "total": 121, "batch": 6}
+{"time": "2026-12-07T13:02:43.678650+00:00", "offset": 126, "total": 127, "batch": 6}
+{"time": "2026-12-07T13:02:51.741668+00:00", "offset": 132, "total": 133, "batch": 6}
+{"time": "2026-12-07T13:03:00.066324+00:00", "offset": 137, "total": 138, "batch": 5}
+{"time": "2026-12-07T13:03:09.197382+00:00", "offset": 143, "total": 144, "batch": 6}
+{"time": "2026-12-07T13:03:17.567405+00:00", "offset": 149, "total": 150, "batch": 6}
