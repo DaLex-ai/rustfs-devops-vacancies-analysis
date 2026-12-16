@@ -1,0 +1,26 @@
+{
+  "before_stop": 76,
+  "after_restart": 74,
+  "pause_seconds": 120,
+  "active_seconds": 226.412319,
+  "rate_per_min": 39.750487251535105,
+  "last_before": 75,
+  "first_after": 76,
+  "wall_seconds": 374.801682,
+  "wall_rate_per_min": 24.012699067876646,
+  "peak_observed_lag": 144,
+  "final_lag": 0,
+  "grade_counts": {
+    "unknown": 98,
+    "lead": 15,
+    "junior": 8,
+    "senior": 21,
+    "middle": 8
+  },
+  "format_counts": {
+    "не указано": 30,
+    "гибрид": 42,
+    "удалённо": 54,
+    "офис": 24
+  }
+}

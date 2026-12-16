@@ -1,0 +1,77 @@
+%3|1796648470.166|FAIL|rdkafka#consumer-1| [thrd:localhost:19092/bootstrap]: localhost:19092/bootstrap: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2040ms in state CONNECT)
+%3|1796648472.330|FAIL|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator: localhost:19092: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2034ms in state CONNECT)
+%3|1796648474.497|FAIL|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator: localhost:19092: Connect to ipv6#[::1]:19092 failed: Unknown error (after 2041ms in state CONNECT, 1 identical error(s) suppressed)
+{"time": "2026-12-07T13:01:19.047950+00:00", "offset": 76, "vacancy_id": 106523916, "grade": "senior", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:20.555368+00:00", "offset": 77, "vacancy_id": 106518310, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:22.062231+00:00", "offset": 78, "vacancy_id": 106483621, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:01:23.570023+00:00", "offset": 79, "vacancy_id": 106482361, "grade": "lead", "work_format": "офис"}
+{"time": "2026-12-07T13:01:25.079170+00:00", "offset": 80, "vacancy_id": 106338748, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:26.586514+00:00", "offset": 81, "vacancy_id": 106233814, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:28.093578+00:00", "offset": 82, "vacancy_id": 106204081, "grade": "senior", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:29.601473+00:00", "offset": 83, "vacancy_id": 106076716, "grade": "senior", "work_format": "офис"}
+{"time": "2026-12-07T13:01:31.107913+00:00", "offset": 84, "vacancy_id": 106073972, "grade": "middle", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:32.617130+00:00", "offset": 85, "vacancy_id": 106037242, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:34.123242+00:00", "offset": 86, "vacancy_id": 105834385, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:35.632331+00:00", "offset": 87, "vacancy_id": 105829908, "grade": "senior", "work_format": "не указано"}
+{"time": "2026-12-07T13:01:37.143226+00:00", "offset": 88, "vacancy_id": 105792507, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:38.648343+00:00", "offset": 89, "vacancy_id": 104571589, "grade": "senior", "work_format": "не указано"}
+{"time": "2026-12-07T13:01:40.154687+00:00", "offset": 90, "vacancy_id": 104571515, "grade": "junior", "work_format": "не указано"}
+{"time": "2026-12-07T13:01:41.661363+00:00", "offset": 91, "vacancy_id": 104570061, "grade": "unknown", "work_format": "офис"}
+{"time": "2026-12-07T13:01:43.170017+00:00", "offset": 92, "vacancy_id": 103936549, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:44.678575+00:00", "offset": 93, "vacancy_id": 103413525, "grade": "middle", "work_format": "офис"}
+{"time": "2026-12-07T13:01:46.184984+00:00", "offset": 94, "vacancy_id": 103239334, "grade": "junior", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:47.691388+00:00", "offset": 95, "vacancy_id": 102375678, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:49.200024+00:00", "offset": 96, "vacancy_id": 102181995, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:01:50.706348+00:00", "offset": 97, "vacancy_id": 100599664, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:52.213482+00:00", "offset": 98, "vacancy_id": 98500318, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:53.720326+00:00", "offset": 99, "vacancy_id": 94774732, "grade": "unknown", "work_format": "офис"}
+{"time": "2026-12-07T13:01:55.227166+00:00", "offset": 100, "vacancy_id": 93100044, "grade": "senior", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:56.734291+00:00", "offset": 101, "vacancy_id": 78051707, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:01:58.240900+00:00", "offset": 102, "vacancy_id": 107219493, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:01:59.748492+00:00", "offset": 103, "vacancy_id": 107218839, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:02:01.254541+00:00", "offset": 104, "vacancy_id": 107217811, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:02.762881+00:00", "offset": 105, "vacancy_id": 107213227, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:04.270472+00:00", "offset": 106, "vacancy_id": 107212991, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:05.778785+00:00", "offset": 107, "vacancy_id": 107212740, "grade": "senior", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:07.285734+00:00", "offset": 108, "vacancy_id": 107212391, "grade": "lead", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:08.795110+00:00", "offset": 109, "vacancy_id": 107211419, "grade": "unknown", "work_format": "офис"}
+{"time": "2026-12-07T13:02:10.301401+00:00", "offset": 110, "vacancy_id": 107208672, "grade": "unknown", "work_format": "офис"}
+{"time": "2026-12-07T13:02:11.810917+00:00", "offset": 111, "vacancy_id": 107208346, "grade": "middle", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:13.317228+00:00", "offset": 112, "vacancy_id": 107207249, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:14.824024+00:00", "offset": 113, "vacancy_id": 107206927, "grade": "middle", "work_format": "офис"}
+{"time": "2026-12-07T13:02:16.332392+00:00", "offset": 114, "vacancy_id": 107206900, "grade": "senior", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:17.838986+00:00", "offset": 115, "vacancy_id": 107206119, "grade": "unknown", "work_format": "офис"}
+{"time": "2026-12-07T13:02:19.346632+00:00", "offset": 116, "vacancy_id": 107205735, "grade": "lead", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:20.856341+00:00", "offset": 117, "vacancy_id": 107204407, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:22.363140+00:00", "offset": 118, "vacancy_id": 107200736, "grade": "senior", "work_format": "не указано"}
+{"time": "2026-12-07T13:02:23.870326+00:00", "offset": 119, "vacancy_id": 107200613, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:25.377580+00:00", "offset": 120, "vacancy_id": 107196541, "grade": "senior", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:26.883401+00:00", "offset": 121, "vacancy_id": 107190885, "grade": "senior", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:28.391956+00:00", "offset": 122, "vacancy_id": 107190033, "grade": "lead", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:29.898917+00:00", "offset": 123, "vacancy_id": 107188543, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:02:31.406619+00:00", "offset": 124, "vacancy_id": 107188411, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:32.914751+00:00", "offset": 125, "vacancy_id": 107185055, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:34.422973+00:00", "offset": 126, "vacancy_id": 107184244, "grade": "middle", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:35.932856+00:00", "offset": 127, "vacancy_id": 107182978, "grade": "lead", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:37.439289+00:00", "offset": 128, "vacancy_id": 107181506, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:38.947532+00:00", "offset": 129, "vacancy_id": 107181504, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:40.454988+00:00", "offset": 130, "vacancy_id": 107178909, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:02:41.963310+00:00", "offset": 131, "vacancy_id": 107174490, "grade": "senior", "work_format": "не указано"}
+{"time": "2026-12-07T13:02:43.471256+00:00", "offset": 132, "vacancy_id": 107166285, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:44.978692+00:00", "offset": 133, "vacancy_id": 107136120, "grade": "middle", "work_format": "офис"}
+{"time": "2026-12-07T13:02:46.485146+00:00", "offset": 134, "vacancy_id": 107072826, "grade": "senior", "work_format": "офис"}
+{"time": "2026-12-07T13:02:47.991122+00:00", "offset": 135, "vacancy_id": 107005612, "grade": "junior", "work_format": "гибрид"}
+{"time": "2026-12-07T13:02:49.498485+00:00", "offset": 136, "vacancy_id": 106990631, "grade": "middle", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:51.004734+00:00", "offset": 137, "vacancy_id": 106989450, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:02:52.510090+00:00", "offset": 138, "vacancy_id": 106969542, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:02:54.016037+00:00", "offset": 139, "vacancy_id": 106915298, "grade": "senior", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:55.524532+00:00", "offset": 140, "vacancy_id": 106909769, "grade": "senior", "work_format": "офис"}
+{"time": "2026-12-07T13:02:57.034104+00:00", "offset": 141, "vacancy_id": 106905862, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:02:58.539844+00:00", "offset": 142, "vacancy_id": 106903112, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:03:00.052791+00:00", "offset": 143, "vacancy_id": 106900976, "grade": "unknown", "work_format": "удалённо"}
+{"time": "2026-12-07T13:03:01.560800+00:00", "offset": 144, "vacancy_id": 106897148, "grade": "unknown", "work_format": "не указано"}
+{"time": "2026-12-07T13:03:03.069348+00:00", "offset": 145, "vacancy_id": 106895039, "grade": "junior", "work_format": "удалённо"}
+{"time": "2026-12-07T13:03:04.576579+00:00", "offset": 146, "vacancy_id": 106893148, "grade": "unknown", "work_format": "офис"}
+{"time": "2026-12-07T13:03:06.083157+00:00", "offset": 147, "vacancy_id": 106876082, "grade": "lead", "work_format": "удалённо"}
+{"time": "2026-12-07T13:03:07.588852+00:00", "offset": 148, "vacancy_id": 106707732, "grade": "unknown", "work_format": "гибрид"}
+{"time": "2026-12-07T13:03:09.096985+00:00", "offset": 149, "vacancy_id": 106698306, "grade": "unknown", "work_format": "удалённо"}
