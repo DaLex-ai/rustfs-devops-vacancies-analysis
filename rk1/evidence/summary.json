@@ -1,0 +1,156 @@
+{
+  "spark_version": "4.0.1",
+  "application": "local-1797509802547",
+  "snapshot": 7111906574929467672,
+  "silver_rows": 5158,
+  "pair_groups": 22311,
+  "job_ids": [
+    0
+  ],
+  "stages": [
+    {
+      "id": 0,
+      "parents": [],
+      "tasks": 2,
+      "name": "toArrow at C:\\Users\\DaLex\\AppData\\Local\\Temp\\ipykernel_34268\\2729488815.py:4",
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 1674339
+    },
+    {
+      "id": 1,
+      "parents": [
+        0
+      ],
+      "tasks": 16,
+      "name": "toArrow at C:\\Users\\DaLex\\AppData\\Local\\Temp\\ipykernel_34268\\2729488815.py:4",
+      "shuffle_read_bytes": 1674339,
+      "shuffle_write_bytes": 0
+    }
+  ],
+  "elapsed_seconds": 4.69701250000071,
+  "frequency_mismatches": 0,
+  "salary_mismatches": 0,
+  "top10": [
+    {
+      "stack_size": 2,
+      "stack": [
+        "Docker",
+        "Kubernetes"
+      ],
+      "vacancy_count": 1221,
+      "salary_count": 290,
+      "median_raw": 250000.0,
+      "hw3_salary_count": 228,
+      "hw3_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Docker",
+        "Linux"
+      ],
+      "vacancy_count": 1190,
+      "salary_count": 314,
+      "median_raw": 209400.0,
+      "hw3_salary_count": 246,
+      "hw3_median": 215000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Kubernetes",
+        "Linux"
+      ],
+      "vacancy_count": 1143,
+      "salary_count": 258,
+      "median_raw": 250000.0,
+      "hw3_salary_count": 198,
+      "hw3_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Ansible",
+        "Linux"
+      ],
+      "vacancy_count": 863,
+      "salary_count": 190,
+      "median_raw": 250000.0,
+      "hw3_salary_count": 141,
+      "hw3_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "DevOps",
+        "Linux"
+      ],
+      "vacancy_count": 825,
+      "salary_count": 232,
+      "median_raw": 200000.0,
+      "hw3_salary_count": 182,
+      "hw3_median": 200000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "DevOps",
+        "Kubernetes"
+      ],
+      "vacancy_count": 800,
+      "salary_count": 199,
+      "median_raw": 250000.0,
+      "hw3_salary_count": 148,
+      "hw3_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "DevOps",
+        "Docker"
+      ],
+      "vacancy_count": 798,
+      "salary_count": 243,
+      "median_raw": 210000.0,
+      "hw3_salary_count": 181,
+      "hw3_median": 210000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Ansible",
+        "Docker"
+      ],
+      "vacancy_count": 774,
+      "salary_count": 183,
+      "median_raw": 250000.0,
+      "hw3_salary_count": 143,
+      "hw3_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Ansible",
+        "Kubernetes"
+      ],
+      "vacancy_count": 756,
+      "salary_count": 161,
+      "median_raw": 250000.0,
+      "hw3_salary_count": 118,
+      "hw3_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Linux",
+        "Python"
+      ],
+      "vacancy_count": 738,
+      "salary_count": 151,
+      "median_raw": 208800.0,
+      "hw3_salary_count": 109,
+      "hw3_median": 230000.0
+    }
+  ],
+  "ui": "http://127.0.0.1:4040"
+}

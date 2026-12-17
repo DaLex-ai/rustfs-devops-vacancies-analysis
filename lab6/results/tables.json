@@ -1,0 +1,9 @@
+{
+  "catalog": "C:\\rustfs-lab\\iceberg-catalog.sqlite",
+  "bronze": "s3://hw6-lake/warehouse/hw6/bronze",
+  "silver": "s3://hw6-lake/warehouse/hw6/silver",
+  "gold": "s3://hw6-lake/warehouse/hw6/gold",
+  "bronze_rows": 229388,
+  "silver_rows": 5158,
+  "gold_rows": 176674
+}

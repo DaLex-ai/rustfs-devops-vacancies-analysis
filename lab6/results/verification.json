@@ -1,0 +1,165 @@
+{
+  "silver_counts": {
+    "salary_net_rub": 1111,
+    "hw3_salary": 762,
+    "with_skills": 3534
+  },
+  "newly_visible": {
+    "1": 49,
+    "2": 358,
+    "3": 1486
+  },
+  "examples": [
+    {
+      "stack_size": 1,
+      "stack": [
+        "Go"
+      ],
+      "salary_count": 10,
+      "old_median": null,
+      "new_median": 300000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "Ubuntu"
+      ],
+      "salary_count": 14,
+      "old_median": null,
+      "new_median": 174000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "Базы данных"
+      ],
+      "salary_count": 15,
+      "old_median": null,
+      "new_median": 200000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "AWS",
+        "Kubernetes"
+      ],
+      "salary_count": 26,
+      "old_median": null,
+      "new_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Ansible",
+        "TeamCity"
+      ],
+      "salary_count": 12,
+      "old_median": null,
+      "new_median": 250000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Azure",
+        "PowerShell"
+      ],
+      "salary_count": 10,
+      "old_median": null,
+      "new_median": 230000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Bash",
+        "Nexus"
+      ],
+      "salary_count": 10,
+      "old_median": null,
+      "new_median": 300000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "Clickhouse",
+        "Grafana"
+      ],
+      "salary_count": 12,
+      "old_median": null,
+      "new_median": 207500.0
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "salary_count": 21,
+      "old_median": null,
+      "new_median": 250000.0
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "AWS",
+        "Grafana",
+        "Linux"
+      ],
+      "salary_count": 10,
+      "old_median": null,
+      "new_median": 250000.0
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "Ansible",
+        "Bash",
+        "Администрирование серверов Linux"
+      ],
+      "salary_count": 19,
+      "old_median": null,
+      "new_median": 220000.0
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "Ansible",
+        "CI/CD",
+        "MySQL"
+      ],
+      "salary_count": 20,
+      "old_median": null,
+      "new_median": 200000.0
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "Ansible",
+        "CI/CD",
+        "Redis"
+      ],
+      "salary_count": 17,
+      "old_median": null,
+      "new_median": 200000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "Proxmox"
+      ],
+      "salary_count": 19,
+      "old_median": null,
+      "new_median": 180000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "Деловая коммуникация"
+      ],
+      "salary_count": 10,
+      "old_median": null,
+      "new_median": 318000.0
+    }
+  ],
+  "status": "PASS"
+}

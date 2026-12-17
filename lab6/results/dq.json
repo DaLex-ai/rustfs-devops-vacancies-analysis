@@ -1,0 +1,10 @@
+{
+  "missing_id": 0,
+  "invalid_date": 0,
+  "invalid_bounds": 0,
+  "bad_numeric": 0,
+  "missing_salary_metadata": 0,
+  "salary_outlier": 0,
+  "bad_skills": 0,
+  "duplicate_ids": 0
+}
