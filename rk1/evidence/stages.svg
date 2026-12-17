@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#466783"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="27" font-size="17" font-weight="bold" fill="#163a55">Spark DAG: Job 0 (toArrow)</text>
+<rect x="20" y="55" width="270" height="93" rx="8" fill="#e2eff7" stroke="#285879" stroke-width="2"/>
+<rect x="470" y="55" width="270" height="93" rx="8" fill="#e2eff7" stroke="#285879" stroke-width="2"/>
+<text x="35" y="80" font-size="16" font-weight="bold" fill="#163a55">Stage 0 — partial aggregate</text>
+<text x="35" y="103" font-size="13" fill="#163a55">Tasks: 2 | SUCCESS</text>
+<text x="35" y="124" font-size="13" fill="#163a55">Shuffle write: 1674339 B</text>
+<text x="485" y="80" font-size="16" font-weight="bold" fill="#163a55">Stage 1 — final aggregate</text>
+<text x="485" y="103" font-size="13" fill="#163a55">Tasks: 16 | SUCCESS</text>
+<text x="485" y="124" font-size="13" fill="#163a55">Shuffle read: 1674339 B</text>
+<path d="M290 100 L463 100" stroke="#466783" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="380" y="88" text-anchor="middle" font-size="13" fill="#163a55">Exchange</text>
+</svg>

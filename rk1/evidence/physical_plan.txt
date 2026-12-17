@@ -1,0 +1,50 @@
+== Physical Plan ==
+ObjectHashAggregate (8)
++- Exchange (7)
+   +- ObjectHashAggregate (6)
+      +- * Project (5)
+         +- * Filter (4)
+            +- * Generate (3)
+               +- * Generate (2)
+                  +- * LocalTableScan (1)
+
+
+(1) LocalTableScan [codegen id : 1]
+Output [3]: [skills#1, salary_net_rub#3, hw3_salary#2]
+Arguments: [skills#1, salary_net_rub#3, hw3_salary#2]
+
+(2) Generate [codegen id : 1]
+Input [3]: [skills#1, salary_net_rub#3, hw3_salary#2]
+Arguments: posexplode(skills#1), [skills#1, salary_net_rub#3, hw3_salary#2], false, [i#4, a#5]
+
+(3) Generate [codegen id : 1]
+Input [5]: [skills#1, salary_net_rub#3, hw3_salary#2, i#4, a#5]
+Arguments: posexplode(skills#1), [salary_net_rub#3, hw3_salary#2, i#4, a#5], false, [j#6, b#7]
+
+(4) Filter [codegen id : 1]
+Input [6]: [salary_net_rub#3, hw3_salary#2, i#4, a#5, j#6, b#7]
+Condition : (i#4 < j#6)
+
+(5) Project [codegen id : 1]
+Output [3]: [salary_net_rub#3, hw3_salary#2, array(a#5, b#7) AS stack#9]
+Input [6]: [salary_net_rub#3, hw3_salary#2, i#4, a#5, j#6, b#7]
+
+(6) ObjectHashAggregate
+Input [3]: [salary_net_rub#3, hw3_salary#2, stack#9]
+Keys [2]: [2 AS 2#25, stack#9]
+Functions [5]: [partial_count(1), partial_count(salary_net_rub#3), partial_percentile(salary_net_rub#3, 0.5, 1, 0, 0, false), partial_count(hw3_salary#2), partial_percentile(hw3_salary#2, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [5]: [count#26L, count#27L, buf#28, count#29L, buf#30]
+Results [7]: [2#25, stack#9, count#31L, count#32L, buf#33, count#34L, buf#35]
+
+(7) Exchange
+Input [7]: [2#25, stack#9, count#31L, count#32L, buf#33, count#34L, buf#35]
+Arguments: hashpartitioning(2#25, stack#9, 16), ENSURE_REQUIREMENTS, [plan_id=30]
+
+(8) ObjectHashAggregate
+Input [7]: [2#25, stack#9, count#31L, count#32L, buf#33, count#34L, buf#35]
+Keys [2]: [2#25, stack#9]
+Functions [5]: [count(1), count(salary_net_rub#3), percentile(salary_net_rub#3, 0.5, 1, 0, 0, false), count(hw3_salary#2), percentile(hw3_salary#2, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [5]: [count(1)#20L, count(salary_net_rub#3)#21L, percentile(salary_net_rub#3, 0.5, 1, 0, 0, false)#22, count(hw3_salary#2)#23L, percentile(hw3_salary#2, 0.5, 1, 0, 0, false)#24]
+Results [7]: [2 AS stack_size#8, stack#9, count(1)#20L AS vacancy_count#10L, count(salary_net_rub#3)#21L AS salary_count#11L, percentile(salary_net_rub#3, 0.5, 1, 0, 0, false)#22 AS median_raw#12, count(hw3_salary#2)#23L AS hw3_salary_count#13L, percentile(hw3_salary#2, 0.5, 1, 0, 0, false)#24 AS hw3_median#14]
+
+

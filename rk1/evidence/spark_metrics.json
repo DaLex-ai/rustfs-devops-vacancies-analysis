@@ -1,0 +1,1438 @@
+{
+  "job": {
+    "jobId": 0,
+    "name": "toArrow at C:\\Users\\DaLex\\AppData\\Local\\Temp\\ipykernel_34268\\2729488815.py:4",
+    "description": "RK1: pair counts and exact medians (toArrow)",
+    "submissionTime": "2026-12-17T12:16:57.271GMT",
+    "completionTime": "2026-12-17T12:17:01.324GMT",
+    "stageIds": [
+      0,
+      1
+    ],
+    "jobGroup": "rk1-pairs-0207b093ef5746a598e1fd82b84869ad",
+    "jobTags": [
+      "spark-session-e491313b-bd27-499d-a6c1-2929650196e9",
+      "spark-session-e491313b-bd27-499d-a6c1-2929650196e9-execution-root-id-0"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 18,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 18,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 18,
+    "numActiveStages": 0,
+    "numCompletedStages": 2,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  "stages": [
+    {
+      "status": "COMPLETE",
+      "stageId": 0,
+      "attemptId": 0,
+      "numTasks": 2,
+      "numActiveTasks": 0,
+      "numCompleteTasks": 2,
+      "numFailedTasks": 0,
+      "numKilledTasks": 0,
+      "numCompletedIndices": 2,
+      "submissionTime": "2026-12-17T12:16:57.310GMT",
+      "firstTaskLaunchedTime": "2026-12-17T12:16:57.671GMT",
+      "completionTime": "2026-12-17T12:17:00.106GMT",
+      "executorDeserializeTime": 410,
+      "executorDeserializeCpuTime": 203125000,
+      "executorRunTime": 4020,
+      "executorCpuTime": 2500000000,
+      "resultSize": 4596,
+      "jvmGcTime": 118,
+      "resultSerializationTime": 42,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0,
+      "peakExecutionMemory": 0,
+      "inputBytes": 0,
+      "inputRecords": 0,
+      "outputBytes": 0,
+      "outputRecords": 0,
+      "shuffleRemoteBlocksFetched": 0,
+      "shuffleLocalBlocksFetched": 0,
+      "shuffleFetchWaitTime": 0,
+      "shuffleRemoteBytesRead": 0,
+      "shuffleRemoteBytesReadToDisk": 0,
+      "shuffleLocalBytesRead": 0,
+      "shuffleReadBytes": 0,
+      "shuffleReadRecords": 0,
+      "shuffleCorruptMergedBlockChunks": 0,
+      "shuffleMergedFetchFallbackCount": 0,
+      "shuffleMergedRemoteBlocksFetched": 0,
+      "shuffleMergedLocalBlocksFetched": 0,
+      "shuffleMergedRemoteChunksFetched": 0,
+      "shuffleMergedLocalChunksFetched": 0,
+      "shuffleMergedRemoteBytesRead": 0,
+      "shuffleMergedLocalBytesRead": 0,
+      "shuffleRemoteReqsDuration": 0,
+      "shuffleMergedRemoteReqsDuration": 0,
+      "shuffleWriteBytes": 1674339,
+      "shuffleWriteTime": 143975100,
+      "shuffleWriteRecords": 29342,
+      "name": "toArrow at C:\\Users\\DaLex\\AppData\\Local\\Temp\\ipykernel_34268\\2729488815.py:4",
+      "description": "RK1: pair counts and exact medians (toArrow)",
+      "details": "org.apache.spark.sql.classic.Dataset.$anonfun$collectAsArrowToPython$1$adapted(Dataset.scala:2152)\norg.apache.spark.security.SocketAuthServer$.$anonfun$serveToStream$2(SocketAuthServer.scala:140)\nscala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)\norg.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:80)\norg.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:77)\norg.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:99)\norg.apache.spark.security.SocketAuthServer$.$anonfun$serveToStream$1(SocketAuthServer.scala:142)\norg.apache.spark.security.SocketAuthServer$.$anonfun$serveToStream$1$adapted(SocketAuthServer.scala:137)\norg.apache.spark.security.SocketFuncServer.handleConnection(SocketAuthServer.scala:114)\norg.apache.spark.security.SocketFuncServer.handleConnection(SocketAuthServer.scala:108)\norg.apache.spark.security.SocketAuthServer$$anon$1.$anonfun$run$4(SocketAuthServer.scala:69)\nscala.util.Try$.apply(Try.scala:217)\norg.apache.spark.security.SocketAuthServer$$anon$1.run(SocketAuthServer.scala:69)",
+      "schedulingPool": "default",
+      "rddIds": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "accumulatorUpdates": [],
+      "tasks": {
+        "1": {
+          "taskId": 1,
+          "index": 1,
+          "attempt": 0,
+          "partitionId": 1,
+          "launchTime": "2026-12-17T12:16:57.698GMT",
+          "duration": 2362,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "PROCESS_LOCAL",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 205,
+            "executorDeserializeCpuTime": 78125000,
+            "executorRunTime": 2010,
+            "executorCpuTime": 1296875000,
+            "resultSize": 2298,
+            "jvmGcTime": 59,
+            "resultSerializationTime": 21,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 0,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 0,
+              "recordsRead": 0,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 811195,
+              "writeTime": 72729300,
+              "recordsWritten": 14222
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 126,
+          "gettingResultTime": 0
+        },
+        "0": {
+          "taskId": 0,
+          "index": 0,
+          "attempt": 0,
+          "partitionId": 0,
+          "launchTime": "2026-12-17T12:16:57.671GMT",
+          "duration": 2402,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "PROCESS_LOCAL",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 205,
+            "executorDeserializeCpuTime": 125000000,
+            "executorRunTime": 2010,
+            "executorCpuTime": 1203125000,
+            "resultSize": 2298,
+            "jvmGcTime": 59,
+            "resultSerializationTime": 21,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 0,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 0,
+              "recordsRead": 0,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 863144,
+              "writeTime": 71245800,
+              "recordsWritten": 15120
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 166,
+          "gettingResultTime": 0
+        }
+      },
+      "executorSummary": {
+        "driver": {
+          "taskTime": 4764,
+          "failedTasks": 0,
+          "succeededTasks": 2,
+          "killedTasks": 0,
+          "inputBytes": 0,
+          "inputRecords": 0,
+          "outputBytes": 0,
+          "outputRecords": 0,
+          "shuffleRead": 0,
+          "shuffleReadRecords": 0,
+          "shuffleWrite": 1674339,
+          "shuffleWriteRecords": 29342,
+          "memoryBytesSpilled": 0,
+          "diskBytesSpilled": 0,
+          "isBlacklistedForStage": false,
+          "peakMemoryMetrics": {
+            "JVMHeapMemory": 142652008,
+            "JVMOffHeapMemory": 171636632,
+            "OnHeapExecutionMemory": 34734016,
+            "OffHeapExecutionMemory": 0,
+            "OnHeapStorageMemory": 38281,
+            "OffHeapStorageMemory": 0,
+            "OnHeapUnifiedMemory": 34772297,
+            "OffHeapUnifiedMemory": 0,
+            "DirectPoolMemory": 184777,
+            "MappedPoolMemory": 0,
+            "ProcessTreeJVMVMemory": 0,
+            "ProcessTreeJVMRSSMemory": 0,
+            "ProcessTreePythonVMemory": 0,
+            "ProcessTreePythonRSSMemory": 0,
+            "ProcessTreeOtherVMemory": 0,
+            "ProcessTreeOtherRSSMemory": 0,
+            "MinorGCCount": 14,
+            "MinorGCTime": 84,
+            "MajorGCCount": 0,
+            "MajorGCTime": 0,
+            "TotalGCTime": 99,
+            "ConcurrentGCCount": 8,
+            "ConcurrentGCTime": 15
+          },
+          "isExcludedForStage": false
+        }
+      },
+      "killedTasksSummary": {},
+      "resourceProfileId": 0,
+      "peakExecutorMetrics": {
+        "JVMHeapMemory": 142652008,
+        "JVMOffHeapMemory": 171636632,
+        "OnHeapExecutionMemory": 34734016,
+        "OffHeapExecutionMemory": 0,
+        "OnHeapStorageMemory": 38281,
+        "OffHeapStorageMemory": 0,
+        "OnHeapUnifiedMemory": 34772297,
+        "OffHeapUnifiedMemory": 0,
+        "DirectPoolMemory": 184777,
+        "MappedPoolMemory": 0,
+        "ProcessTreeJVMVMemory": 0,
+        "ProcessTreeJVMRSSMemory": 0,
+        "ProcessTreePythonVMemory": 0,
+        "ProcessTreePythonRSSMemory": 0,
+        "ProcessTreeOtherVMemory": 0,
+        "ProcessTreeOtherRSSMemory": 0,
+        "MinorGCCount": 14,
+        "MinorGCTime": 84,
+        "MajorGCCount": 0,
+        "MajorGCTime": 0,
+        "TotalGCTime": 99,
+        "ConcurrentGCCount": 8,
+        "ConcurrentGCTime": 15
+      },
+      "isShufflePushEnabled": false,
+      "shuffleMergersCount": 0
+    },
+    {
+      "status": "COMPLETE",
+      "stageId": 1,
+      "attemptId": 0,
+      "numTasks": 16,
+      "numActiveTasks": 0,
+      "numCompleteTasks": 16,
+      "numFailedTasks": 0,
+      "numKilledTasks": 0,
+      "numCompletedIndices": 16,
+      "submissionTime": "2026-12-17T12:17:00.160GMT",
+      "firstTaskLaunchedTime": "2026-12-17T12:17:00.221GMT",
+      "completionTime": "2026-12-17T12:17:01.298GMT",
+      "executorDeserializeTime": 264,
+      "executorDeserializeCpuTime": 109375000,
+      "executorRunTime": 1779,
+      "executorCpuTime": 1203125000,
+      "resultSize": 1932421,
+      "jvmGcTime": 44,
+      "resultSerializationTime": 4,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0,
+      "peakExecutionMemory": 0,
+      "inputBytes": 0,
+      "inputRecords": 0,
+      "outputBytes": 0,
+      "outputRecords": 0,
+      "shuffleRemoteBlocksFetched": 0,
+      "shuffleLocalBlocksFetched": 32,
+      "shuffleFetchWaitTime": 0,
+      "shuffleRemoteBytesRead": 0,
+      "shuffleRemoteBytesReadToDisk": 0,
+      "shuffleLocalBytesRead": 1674339,
+      "shuffleReadBytes": 1674339,
+      "shuffleReadRecords": 29342,
+      "shuffleCorruptMergedBlockChunks": 0,
+      "shuffleMergedFetchFallbackCount": 0,
+      "shuffleMergedRemoteBlocksFetched": 0,
+      "shuffleMergedLocalBlocksFetched": 0,
+      "shuffleMergedRemoteChunksFetched": 0,
+      "shuffleMergedLocalChunksFetched": 0,
+      "shuffleMergedRemoteBytesRead": 0,
+      "shuffleMergedLocalBytesRead": 0,
+      "shuffleRemoteReqsDuration": 0,
+      "shuffleMergedRemoteReqsDuration": 0,
+      "shuffleWriteBytes": 0,
+      "shuffleWriteTime": 0,
+      "shuffleWriteRecords": 0,
+      "name": "toArrow at C:\\Users\\DaLex\\AppData\\Local\\Temp\\ipykernel_34268\\2729488815.py:4",
+      "description": "RK1: pair counts and exact medians (toArrow)",
+      "details": "org.apache.spark.sql.classic.Dataset.$anonfun$collectAsArrowToPython$1$adapted(Dataset.scala:2152)\norg.apache.spark.security.SocketAuthServer$.$anonfun$serveToStream$2(SocketAuthServer.scala:140)\nscala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)\norg.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:80)\norg.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:77)\norg.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:99)\norg.apache.spark.security.SocketAuthServer$.$anonfun$serveToStream$1(SocketAuthServer.scala:142)\norg.apache.spark.security.SocketAuthServer$.$anonfun$serveToStream$1$adapted(SocketAuthServer.scala:137)\norg.apache.spark.security.SocketFuncServer.handleConnection(SocketAuthServer.scala:114)\norg.apache.spark.security.SocketFuncServer.handleConnection(SocketAuthServer.scala:108)\norg.apache.spark.security.SocketAuthServer$$anon$1.$anonfun$run$4(SocketAuthServer.scala:69)\nscala.util.Try$.apply(Try.scala:217)\norg.apache.spark.security.SocketAuthServer$$anon$1.run(SocketAuthServer.scala:69)",
+      "schedulingPool": "default",
+      "rddIds": [
+        6,
+        4,
+        5
+      ],
+      "accumulatorUpdates": [],
+      "tasks": {
+        "5": {
+          "taskId": 5,
+          "index": 3,
+          "attempt": 0,
+          "partitionId": 3,
+          "launchTime": "2026-12-17T12:17:00.785GMT",
+          "duration": 76,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 3,
+            "executorDeserializeCpuTime": 15625000,
+            "executorRunTime": 66,
+            "executorCpuTime": 62500000,
+            "resultSize": 123119,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 104772,
+              "recordsRead": 1853,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 7,
+          "gettingResultTime": 0
+        },
+        "10": {
+          "taskId": 10,
+          "index": 8,
+          "attempt": 0,
+          "partitionId": 8,
+          "launchTime": "2026-12-17T12:17:01.017GMT",
+          "duration": 73,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 5,
+            "executorDeserializeCpuTime": 15625000,
+            "executorRunTime": 55,
+            "executorCpuTime": 46875000,
+            "resultSize": 121355,
+            "jvmGcTime": 6,
+            "resultSerializationTime": 4,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 103563,
+              "recordsRead": 1828,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 9,
+          "gettingResultTime": 0
+        },
+        "14": {
+          "taskId": 14,
+          "index": 12,
+          "attempt": 0,
+          "partitionId": 12,
+          "launchTime": "2026-12-17T12:17:01.184GMT",
+          "duration": 55,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 7,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 44,
+            "executorCpuTime": 46875000,
+            "resultSize": 123172,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 106874,
+              "recordsRead": 1892,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 4,
+          "gettingResultTime": 0
+        },
+        "6": {
+          "taskId": 6,
+          "index": 4,
+          "attempt": 0,
+          "partitionId": 4,
+          "launchTime": "2026-12-17T12:17:00.858GMT",
+          "duration": 95,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 5,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 80,
+            "executorCpuTime": 93750000,
+            "resultSize": 122442,
+            "jvmGcTime": 4,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 108380,
+              "recordsRead": 1848,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 10,
+          "gettingResultTime": 0
+        },
+        "9": {
+          "taskId": 9,
+          "index": 7,
+          "attempt": 0,
+          "partitionId": 7,
+          "launchTime": "2026-12-17T12:17:00.952GMT",
+          "duration": 67,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 4,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 56,
+            "executorCpuTime": 62500000,
+            "resultSize": 118952,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 100061,
+              "recordsRead": 1783,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 7,
+          "gettingResultTime": 0
+        },
+        "13": {
+          "taskId": 13,
+          "index": 11,
+          "attempt": 0,
+          "partitionId": 11,
+          "launchTime": "2026-12-17T12:17:01.103GMT",
+          "duration": 85,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 6,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 72,
+            "executorCpuTime": 62500000,
+            "resultSize": 116332,
+            "jvmGcTime": 8,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 99747,
+              "recordsRead": 1776,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 7,
+          "gettingResultTime": 0
+        },
+        "2": {
+          "taskId": 2,
+          "index": 0,
+          "attempt": 0,
+          "partitionId": 0,
+          "launchTime": "2026-12-17T12:17:00.221GMT",
+          "duration": 565,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 90,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 460,
+            "executorCpuTime": 218750000,
+            "resultSize": 118549,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 105424,
+              "recordsRead": 1798,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 15,
+          "gettingResultTime": 0
+        },
+        "17": {
+          "taskId": 17,
+          "index": 15,
+          "attempt": 0,
+          "partitionId": 15,
+          "launchTime": "2026-12-17T12:17:01.243GMT",
+          "duration": 55,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 4,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 46,
+            "executorCpuTime": 46875000,
+            "resultSize": 120973,
+            "jvmGcTime": 4,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 103979,
+              "recordsRead": 1798,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 5,
+          "gettingResultTime": 0
+        },
+        "12": {
+          "taskId": 12,
+          "index": 10,
+          "attempt": 0,
+          "partitionId": 10,
+          "launchTime": "2026-12-17T12:17:01.089GMT",
+          "duration": 96,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 12,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 78,
+            "executorCpuTime": 62500000,
+            "resultSize": 120480,
+            "jvmGcTime": 8,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 104309,
+              "recordsRead": 1850,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 6,
+          "gettingResultTime": 0
+        },
+        "7": {
+          "taskId": 7,
+          "index": 5,
+          "attempt": 0,
+          "partitionId": 5,
+          "launchTime": "2026-12-17T12:17:00.860GMT",
+          "duration": 93,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 7,
+            "executorDeserializeCpuTime": 15625000,
+            "executorRunTime": 78,
+            "executorCpuTime": 78125000,
+            "resultSize": 119430,
+            "jvmGcTime": 4,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 105472,
+              "recordsRead": 1845,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 8,
+          "gettingResultTime": 0
+        },
+        "3": {
+          "taskId": 3,
+          "index": 1,
+          "attempt": 0,
+          "partitionId": 1,
+          "launchTime": "2026-12-17T12:17:00.226GMT",
+          "duration": 560,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 90,
+            "executorDeserializeCpuTime": 15625000,
+            "executorRunTime": 460,
+            "executorCpuTime": 140625000,
+            "resultSize": 120634,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 102246,
+              "recordsRead": 1839,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 10,
+          "gettingResultTime": 0
+        },
+        "16": {
+          "taskId": 16,
+          "index": 14,
+          "attempt": 0,
+          "partitionId": 14,
+          "launchTime": "2026-12-17T12:17:01.239GMT",
+          "duration": 54,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 5,
+            "executorDeserializeCpuTime": 15625000,
+            "executorRunTime": 44,
+            "executorCpuTime": 46875000,
+            "resultSize": 117446,
+            "jvmGcTime": 4,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 102265,
+              "recordsRead": 1774,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 5,
+          "gettingResultTime": 0
+        },
+        "11": {
+          "taskId": 11,
+          "index": 9,
+          "attempt": 0,
+          "partitionId": 9,
+          "launchTime": "2026-12-17T12:17:01.025GMT",
+          "duration": 81,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 4,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 68,
+            "executorCpuTime": 62500000,
+            "resultSize": 120506,
+            "jvmGcTime": 6,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 107736,
+              "recordsRead": 1823,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 9,
+          "gettingResultTime": 0
+        },
+        "8": {
+          "taskId": 8,
+          "index": 6,
+          "attempt": 0,
+          "partitionId": 6,
+          "launchTime": "2026-12-17T12:17:00.949GMT",
+          "duration": 76,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 8,
+            "executorDeserializeCpuTime": 0,
+            "executorRunTime": 62,
+            "executorCpuTime": 62500000,
+            "resultSize": 125566,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 111129,
+              "recordsRead": 1939,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 6,
+          "gettingResultTime": 0
+        },
+        "4": {
+          "taskId": 4,
+          "index": 2,
+          "attempt": 0,
+          "partitionId": 2,
+          "launchTime": "2026-12-17T12:17:00.783GMT",
+          "duration": 77,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 6,
+            "executorDeserializeCpuTime": 15625000,
+            "executorRunTime": 66,
+            "executorCpuTime": 62500000,
+            "resultSize": 122684,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 106469,
+              "recordsRead": 1847,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 5,
+          "gettingResultTime": 0
+        },
+        "15": {
+          "taskId": 15,
+          "index": 13,
+          "attempt": 0,
+          "partitionId": 13,
+          "launchTime": "2026-12-17T12:17:01.186GMT",
+          "duration": 59,
+          "executorId": "driver",
+          "host": "kubernetes.docker.internal",
+          "status": "SUCCESS",
+          "taskLocality": "ANY",
+          "speculative": false,
+          "accumulatorUpdates": [],
+          "taskMetrics": {
+            "executorDeserializeTime": 8,
+            "executorDeserializeCpuTime": 15625000,
+            "executorRunTime": 44,
+            "executorCpuTime": 46875000,
+            "resultSize": 120781,
+            "jvmGcTime": 0,
+            "resultSerializationTime": 0,
+            "memoryBytesSpilled": 0,
+            "diskBytesSpilled": 0,
+            "peakExecutionMemory": 0,
+            "inputMetrics": {
+              "bytesRead": 0,
+              "recordsRead": 0
+            },
+            "outputMetrics": {
+              "bytesWritten": 0,
+              "recordsWritten": 0
+            },
+            "shuffleReadMetrics": {
+              "remoteBlocksFetched": 0,
+              "localBlocksFetched": 2,
+              "fetchWaitTime": 0,
+              "remoteBytesRead": 0,
+              "remoteBytesReadToDisk": 0,
+              "localBytesRead": 101913,
+              "recordsRead": 1849,
+              "remoteReqsDuration": 0,
+              "shufflePushReadMetrics": {
+                "corruptMergedBlockChunks": 0,
+                "mergedFetchFallbackCount": 0,
+                "remoteMergedBlocksFetched": 0,
+                "localMergedBlocksFetched": 0,
+                "remoteMergedChunksFetched": 0,
+                "localMergedChunksFetched": 0,
+                "remoteMergedBytesRead": 0,
+                "localMergedBytesRead": 0,
+                "remoteMergedReqsDuration": 0
+              }
+            },
+            "shuffleWriteMetrics": {
+              "bytesWritten": 0,
+              "writeTime": 0,
+              "recordsWritten": 0
+            }
+          },
+          "executorLogs": {},
+          "schedulerDelay": 7,
+          "gettingResultTime": 0
+        }
+      },
+      "executorSummary": {
+        "driver": {
+          "taskTime": 2167,
+          "failedTasks": 0,
+          "succeededTasks": 16,
+          "killedTasks": 0,
+          "inputBytes": 0,
+          "inputRecords": 0,
+          "outputBytes": 0,
+          "outputRecords": 0,
+          "shuffleRead": 1674339,
+          "shuffleReadRecords": 29342,
+          "shuffleWrite": 0,
+          "shuffleWriteRecords": 0,
+          "memoryBytesSpilled": 0,
+          "diskBytesSpilled": 0,
+          "isBlacklistedForStage": false,
+          "peakMemoryMetrics": {
+            "JVMHeapMemory": 0,
+            "JVMOffHeapMemory": 0,
+            "OnHeapExecutionMemory": 0,
+            "OffHeapExecutionMemory": 0,
+            "OnHeapStorageMemory": 0,
+            "OffHeapStorageMemory": 0,
+            "OnHeapUnifiedMemory": 0,
+            "OffHeapUnifiedMemory": 0,
+            "DirectPoolMemory": 0,
+            "MappedPoolMemory": 0,
+            "ProcessTreeJVMVMemory": 0,
+            "ProcessTreeJVMRSSMemory": 0,
+            "ProcessTreePythonVMemory": 0,
+            "ProcessTreePythonRSSMemory": 0,
+            "ProcessTreeOtherVMemory": 0,
+            "ProcessTreeOtherRSSMemory": 0,
+            "MinorGCCount": 0,
+            "MinorGCTime": 0,
+            "MajorGCCount": 0,
+            "MajorGCTime": 0,
+            "TotalGCTime": 0,
+            "ConcurrentGCCount": 0,
+            "ConcurrentGCTime": 0
+          },
+          "isExcludedForStage": false
+        }
+      },
+      "killedTasksSummary": {},
+      "resourceProfileId": 0,
+      "peakExecutorMetrics": {
+        "JVMHeapMemory": 0,
+        "JVMOffHeapMemory": 0,
+        "OnHeapExecutionMemory": 0,
+        "OffHeapExecutionMemory": 0,
+        "OnHeapStorageMemory": 0,
+        "OffHeapStorageMemory": 0,
+        "OnHeapUnifiedMemory": 0,
+        "OffHeapUnifiedMemory": 0,
+        "DirectPoolMemory": 0,
+        "MappedPoolMemory": 0,
+        "ProcessTreeJVMVMemory": 0,
+        "ProcessTreeJVMRSSMemory": 0,
+        "ProcessTreePythonVMemory": 0,
+        "ProcessTreePythonRSSMemory": 0,
+        "ProcessTreeOtherVMemory": 0,
+        "ProcessTreeOtherRSSMemory": 0,
+        "MinorGCCount": 0,
+        "MinorGCTime": 0,
+        "MajorGCCount": 0,
+        "MajorGCTime": 0,
+        "TotalGCTime": 0,
+        "ConcurrentGCCount": 0,
+        "ConcurrentGCTime": 0
+      },
+      "isShufflePushEnabled": false,
+      "shuffleMergersCount": 0
+    }
+  ]
+}
