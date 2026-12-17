@@ -1,0 +1,137 @@
+[
+  {
+    "committed_at": "2026-12-07 12:31:00.576000",
+    "snapshot_id": 9187415625206596268,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "s3://hw6-lake/warehouse/hw6/gold/metadata/snap-9187415625206596268-0-8e02da31-1c2b-4bb6-b858-cff6323a8b48.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "827866"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "176674"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "176674"
+      ],
+      [
+        "total-files-size",
+        "827866"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-07 12:31:10.419000",
+    "snapshot_id": 2416239278975975909,
+    "parent_id": 9187415625206596268,
+    "operation": "delete",
+    "manifest_list": "s3://hw6-lake/warehouse/hw6/gold/metadata/snap-2416239278975975909-0-96dc22a9-94b0-42d7-8704-070df765bdbf.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "827866"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "176674"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-07 12:31:17.138000",
+    "snapshot_id": 8378316189130257435,
+    "parent_id": 2416239278975975909,
+    "operation": "append",
+    "manifest_list": "s3://hw6-lake/warehouse/hw6/gold/metadata/snap-8378316189130257435-0-eac31595-c5d5-471e-8cec-d11394dcd270.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "832752"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "176674"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "176674"
+      ],
+      [
+        "total-files-size",
+        "832752"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]
